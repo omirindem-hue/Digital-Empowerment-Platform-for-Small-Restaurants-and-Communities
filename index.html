@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Halal Kitchen | Digital Empowerment Platform for Small Restaurants</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Halal Kitchen serves authentic Nigerian meals — Jollof Rice, Pounded Yam, Pepper Soup, and more — in Kano. Order online for delivery or pickup via WhatsApp.">
+  <meta name="keywords" content="Halal Kitchen, Nigerian food Kano, Jollof Rice Kano, halal restaurant Kano, food delivery Kano, Nigerian restaurant, pepper soup, pounded yam, order food online Kano">
+  <meta name="author" content="Halal Kitchen">
+  <link rel="canonical" href="https://halalkitchen.ng/">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="restaurant.restaurant">
+  <meta property="og:title" content="Halal Kitchen | Authentic Nigerian Restaurant in Kano">
+  <meta property="og:description" content="Order authentic Nigerian meals online — Jollof Rice, Pounded Yam, Pepper Soup, and more. Fast delivery or pickup in Kano.">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta property="og:url" content="https://halalkitchen.ng/">
+  <meta property="og:locale" content="en_NG">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Halal Kitchen | Authentic Nigerian Restaurant in Kano">
+  <meta name="twitter:description" content="Order authentic Nigerian meals online in Kano — Jollof Rice, Pounded Yam, Pepper Soup, and more.">
+  <meta name="twitter:image" content="images/hero.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="images/Logo.jpg">
+  <link rel="apple-touch-icon" href="images/Logo.jpg">
+
+  <!-- PWA -->
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen" class="loading-screen">
+    <div class="loading-content">
+      <img src="images/Logo.jpg" alt="Halal Kitchen" class="loading-logo">
+      <h1>Halal Kitchen</h1>
+      <p class="loading-spinner-text">Loading…</p>
+      <p class="loading-tagline">Digital Empowerment Platform</p>
+    </div>
+  </div>
+
+  <!-- Offline Detection Banner -->
+  <div id="offline-banner" class="offline-banner hidden">
+    ⚠️ You are offline. Browsing cached content.
+  </div>
+
+  <!-- Project Banner -->
+  <div class="project-banner">
+    🚀 3MTT Knowledge Showcase Project — Digital Empowerment Platform for Small Restaurants &amp; Communities
+  </div>
+
+  <!-- Live Notification Panel (Toast) -->
+  <div id="notification-panel" class="notification-panel" aria-live="polite"></div>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header Section -->
+  <header class="header">
+    <div class="top-bar">
+      <p>📍 Rakad Tsamiya-Boka, Hotoro, Kano</p>
+      <p>📞 08038079393 | ✉️ muritador2@gmail.com</p>
+    </div>
+
+    <nav class="navbar" id="navbar">
+      <div class="Logo">
+         <img src="images/Logo.jpg" alt="Logo">
+        <h1>Halal Kitchen</h1>
+      </div>
+
+      <ul class="nav-links" id="nav-links-list">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="admin.html">Dashboard</a></li>
+      </ul>
+
+      <div class="nav-actions">
+          <a href="#menu" class="order-btn">Order Now</a>
+      </div>
+      
+<button type="button" class="cart-icon" aria-label="View cart">
+    🛒
+    <span id="cart-count" aria-live="polite">0</span>
+</button>
+
+      <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links-list">☰</button>
+    </nav>
+  </header>
+
+  <div class="status-bar">
+    <span id="restaurant-status" class="status-badge">Checking hours…</span>
+    <span id="restaurant-countdown" class="status-countdown"></span>
+    <span class="status-wait">⏱ Typical wait: 20–30 minutes</span>
+  </div>
+
+  <!-- Main Content Placeholder -->
+  <main id="main-content">
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <span class="welcome-tag">
+            🍽 Welcome to Halal Kitchen
+        </span>
+        <h2>
+            Authentic Nigerian Flavours,
+            <span>Freshly Prepared Every Day</span>
+        </h2>
+        <p>
+            Enjoy delicious halal meals made from fresh ingredients and
+            traditional Nigerian recipes. Whether you're dining in,
+            ordering for your family, or requesting delivery,
+            Halal Kitchen is ready to serve you.
+        </p>
+        <div class="hero-buttons">
+            <a href="#menu" class="btn">View Our Menu</a>
+            <a href="https://wa.me/2348038079393?text=Hello%20Halal%20Kitchen,%20I%20want%20to%20place%20an%20order." class="btn btn-secondary">Order Now</a>
+        </div>
+    </div>
+</section>
+
+<section class="hero-stats">
+  <div class="hero-stat">
+    <h2 class="counter" data-target="500">0</h2>
+    <p>Customers Served</p>
+  </div>
+  <div class="hero-stat">
+    <h2 class="counter" data-target="150">0</h2>
+    <p>Community Meals</p>
+  </div>
+  <div class="hero-stat">
+    <h2 class="counter" data-target="20">0</h2>
+    <p>Partner Vendors</p>
+  </div>
+  <div class="hero-stat">
+    <h2>4.9★</h2>
+    <p>Customer Rating</p>
+  </div>
+</section>
+
+<section class="how-it-works">
+  <h2>How the Platform Works</h2>
+  <div class="steps">
+    <div><h3>1</h3><p>Browse Meals</p></div>
+    <div><h3>2</h3><p>Add to Cart</p></div>
+    <div><h3>3</h3><p>Checkout</p></div>
+    <div><h3>4</h3><p>WhatsApp Confirmation</p></div>
+    <div><h3>5</h3><p>Meal Delivered</p></div>
+  </div>
+</section>
+
+<section class="why-us">
+    <h2>Why Choose Halal Kitchen?</h2>
+    <p>
+        We combine authentic Nigerian flavours with modern technology
+        to make ordering food easier, faster and more convenient.
+    </p>
+    <div class="features">
+        <div class="feature-card">
+            <h3>🥗 Fresh Ingredients</h3>
+            <p>Every meal is prepared using fresh, quality ingredients.</p>
+        </div>
+        <div class="feature-card">
+            <h3>🚚 Fast Delivery</h3>
+            <p>Quick delivery across Kano.</p>
+        </div>
+        <div class="feature-card">
+            <h3>💰 Affordable Meals</h3>
+            <p>Quality meals at prices everyone can afford.</p>
+        </div>
+        <div class="feature-card">
+            <h3>❤️ Customer Satisfaction</h3>
+            <p>Your happiness is our priority.</p>
+        </div>
+    </div>
+</section>
+
+<section class="statistics glass-stats">
+    <div class="stat-box">
+        <h2 class="counter" data-target="50">0</h2>
+        <p>Meals</p>
+    </div>
+    <div class="stat-box">
+        <h2 class="counter" data-target="1000">0</h2>
+        <p>Happy Customers</p>
+    </div>
+    <div class="stat-box">
+        <h2 class="counter" data-target="15">0</h2>
+        <p>Professional Chefs</p>
+    </div>
+    <div class="stat-box">
+        <h2>4.9★</h2>
+        <p>Customer Rating</p>
+    </div>
+</section>
+
+<section class="special-section">
+  <div class="special-container">
+    <div class="special-text">
+      <span class="special-tag">⭐ Today's Special</span>
+      <h2>Jollof Rice</h2>
+      <p>Smoky Nigerian rice cooked in rich tomato sauce — our most-loved dish, freshly made today.</p>
+      <span class="special-price">₦3,000</span>
+      <div class="special-actions">
+        <button class="add-to-cart btn" data-name="Jollof Rice" data-price="3000">
+            Add to Cart
+        </button>
+        <button class="favorite-btn favorite-btn-inline" data-name="Jollof Rice" aria-label="Save to favourites">♡</button>
+      </div>
+    </div>
+    <div class="special-image">
+      <img loading="lazy" src="images/jollof.jpeg" alt="Jollof Rice">
+    </div>
+  </div>
+</section>
+
+<section class="popular-section">
+  <h2>🔥 Popular Meals</h2>
+  <p class="popular-subtitle">Customer favourites, ordered again and again.</p>
+
+  <div class="popular-grid">
+    <div class="menu-item">
+      <span class="badge badge-popular">🔥 Popular</span>
+      <button class="favorite-btn" data-name="Pounded Yam" aria-label="Save to favourites">♡</button>
+      <img loading="lazy" src="images/pounded.jpg" alt="Pounded Yam">
+      <h4>Pounded Yam</h4>
+      <p>Soft and smooth yam swallow.</p>
+      <span class="price">₦2,500</span>
+      <button class="add-to-cart" data-name="Pounded Yam" data-price="2500">Add to Cart</button>
+    </div>
+
+    <div class="menu-item">
+      <span class="badge badge-popular">🔥 Popular</span>
+      <button class="favorite-btn" data-name="Goat Meat Pepper Soup" aria-label="Save to favourites">♡</button>
+      <img loading="lazy" src="images/Goat Meat Pepper Soup.jpg" alt="Goat Meat Pepper Soup">
+      <h4>Goat Meat Pepper Soup</h4>
+      <p>Spicy goat meat pepper soup.</p>
+      <span class="price">₦4,500</span>
+      <button class="add-to-cart" data-name="Goat Meat Pepper Soup" data-price="4500">Add to Cart</button>
+    </div>
+
+    <div class="menu-item">
+      <span class="badge badge-popular">🔥 Popular</span>
+      <button class="favorite-btn" data-name="Zobo" aria-label="Save to favourites">♡</button>
+      <img loading="lazy" src="images/Zobo.jpg" alt="Zobo">
+      <h4>Zobo</h4>
+      <p>Refreshing hibiscus drink.</p>
+      <span class="price">₦1,000</span>
+      <button class="add-to-cart" data-name="Zobo" data-price="1000">Add to Cart</button>
+    </div>
+
+    <div class="menu-item">
+      <span class="badge badge-popular">🔥 Popular</span>
+      <button class="favorite-btn" data-name="Fried Rice" aria-label="Save to favourites">♡</button>
+      <img loading="lazy" src="images/fried.jpg" alt="Fried Rice">
+      <h4>Fried Rice</h4>
+      <p>Rice stir-fried with vegetables and chicken.</p>
+      <span class="price">₦3,200</span>
+      <button class="add-to-cart" data-name="Fried Rice" data-price="3200">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+
+<div id="menu" class="menu-section">
+  <h2>Our Menu</h2>
+
+  <div class="menu-controls">
+    <div class="menu-search">
+      <span class="menu-search-icon">🔍</span>
+      <input type="text" id="menu-search-input" placeholder="Search meals...">
+    </div>
+
+    <div class="menu-filters" id="menu-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="rice">Rice</button>
+      <button class="filter-btn" data-filter="swallow">Swallow</button>
+      <button class="filter-btn" data-filter="pepper-soup">Pepper Soup</button>
+      <button class="filter-btn" data-filter="drinks">Drinks</button>
+      <button class="filter-btn" data-filter="favourites">❤️ Favourites</button>
+    </div>
+
+    <div class="menu-sort">
+      <label for="menu-sort-select">Sort:</label>
+      <select id="menu-sort-select">
+        <option value="default">Default</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="alpha">Alphabetical (A–Z)</option>
+      </select>
+    </div>
+  </div>
+
+  <p id="menu-no-results" class="menu-no-results">No meals match your search.</p>
+
+  <div class="menu-category">
+    <h3>Rice Dishes</h3>
+
+    <div class="menu-grid">
+      
+      <div class="menu-item" data-category="rice">
+          <span class="badge badge-special">⭐ Today's Special</span>
+          <button class="favorite-btn" data-name="Jollof Rice" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/jollof.jpeg" alt="Jollof Rice">
+          <h4>Jollof Rice</h4>
+          <p>Smoky Nigerian rice cooked in rich tomato sauce.</p>
+          <span class="price">₦3,000</span>
+          <button class="add-to-cart" data-name="Jollof Rice" data-price="3000">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-jollof-rice" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-jollof-rice">
+        <p><strong>Calories:</strong> ~450 kcal</p>
+        <p><strong>Protein:</strong> ~9g</p>
+        <p><strong>Allergens:</strong> None</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="rice">
+          <span class="badge badge-popular">🔥 Popular</span>
+          <button class="favorite-btn" data-name="Fried Rice" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/fried.jpg" alt="Fried Rice">
+          <h4>Fried Rice</h4>
+          <p>Rice stir-fried with vegetables and chicken.</p>
+          <span class="price">₦3,200</span>
+          <button class="add-to-cart" data-name="Fried Rice" data-price="3200">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-fried-rice" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-fried-rice">
+        <p><strong>Calories:</strong> ~480 kcal</p>
+        <p><strong>Protein:</strong> ~12g</p>
+        <p><strong>Allergens:</strong> Egg</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+        </div>
+
+      <div class="menu-item" data-category="rice">
+          <button class="favorite-btn" data-name="Ofada Rice" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/ofada.jpg" alt="Ofada Rice">
+          <h4>Ofada Rice & Plantain</h4>
+          <p>Local rice served with plantain.</p>
+          <span class="price">₦3,500</span>
+          <button class="add-to-cart" data-name="Ofada Rice" data-price="3500">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-ofada-rice" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-ofada-rice">
+        <p><strong>Calories:</strong> ~500 kcal</p>
+        <p><strong>Protein:</strong> ~8g</p>
+        <p><strong>Allergens:</strong> None</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="rice">
+          <button class="favorite-btn" data-name="White Rice" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/White Rice.jpg" alt="White Rice">
+          <h4>White Rice</h4>
+          <p>Local rice served with plantain.</p>
+          <span class="price">₦3,500</span>
+        <button class="add-to-cart" data-name="White Rice" data-price="3500">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-white-rice" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-white-rice">
+        <p><strong>Calories:</strong> ~380 kcal</p>
+        <p><strong>Protein:</strong> ~6g</p>
+        <p><strong>Allergens:</strong> None</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="rice">
+          <button class="favorite-btn" data-name="Coconut Rice" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/Coconut Rice.jpg" alt="Coconut Rice">
+          <h4>Coconut Rice & Sauce</h4>
+          <p>Coconut rice served with spicy green pepper sauce.</p>
+          <span class="price">₦3,500</span>
+        <button class="add-to-cart" data-name="Coconut Rice" data-price="3500">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-coconut-rice" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-coconut-rice">
+        <p><strong>Calories:</strong> ~470 kcal</p>
+        <p><strong>Protein:</strong> ~7g</p>
+        <p><strong>Allergens:</strong> Coconut</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+    </div>
+  </div>
+
+  <div class="menu-category">
+    <h3>Swallows</h3>
+
+    <div class="menu-grid">
+      <div class="menu-item" data-category="swallow">
+          <span class="badge badge-popular">🔥 Popular</span>
+          <button class="favorite-btn" data-name="Pounded Yam" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/pounded.jpg" alt="Pounded Yam">
+          <h4>Pounded Yam</h4>
+          <p>Soft and smooth yam swallow.</p>
+          <span class="price">₦2,500</span>
+          <button class="add-to-cart" data-name="Pounded Yam" data-price="2500">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-pounded-yam" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-pounded-yam">
+        <p><strong>Calories:</strong> ~350 kcal</p>
+        <p><strong>Protein:</strong> ~3g</p>
+        <p><strong>Allergens:</strong> None</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="swallow">
+          <button class="favorite-btn" data-name="Eba" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/eba.png" alt="Eba">
+          <h4>Eba</h4>
+          <p>Garri swallow served with egunsi.</p>
+          <span class="price">₦1,800</span>
+          <button class="add-to-cart" data-name="Eba" data-price="1800">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-eba" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-eba">
+        <p><strong>Calories:</strong> ~320 kcal</p>
+        <p><strong>Protein:</strong> ~2g</p>
+        <p><strong>Allergens:</strong> Seeds (egusi)</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="swallow">
+          <button class="favorite-btn" data-name="Fufu" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/Fufu.jpg" alt="Fufu">
+          <h4>Fufu</h4>
+          <p>Fufu served with egusi.</p>
+          <span class="price">₦2,500</span>
+          <button class="add-to-cart" data-name="Fufu" data-price="2500">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-fufu" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-fufu">
+        <p><strong>Calories:</strong> ~300 kcal</p>
+        <p><strong>Protein:</strong> ~2g</p>
+        <p><strong>Allergens:</strong> Seeds (egusi)</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="swallow">
+          <button class="favorite-btn" data-name="Semovita" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/Semovita.jpg" alt="Semovita">
+          <h4>Semovita</h4>
+          <p>Semovita served with soup.</p>
+          <span class="price">₦2,800</span>
+          <button class="add-to-cart" data-name="Semovita" data-price="2800">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-semovita" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-semovita">
+        <p><strong>Calories:</strong> ~340 kcal</p>
+        <p><strong>Protein:</strong> ~4g</p>
+        <p><strong>Allergens:</strong> Gluten (wheat)</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="swallow">
+          <button class="favorite-btn" data-name="Amala" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/amala.jpeg" alt="Amala">
+          <h4>Amala</h4>
+          <p>Yam flour swallow best with ewedu.</p>
+          <span class="price">₦2,000</span>
+          <button class="add-to-cart" data-name="Amala" data-price="2000">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-amala" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-amala">
+        <p><strong>Calories:</strong> ~310 kcal</p>
+        <p><strong>Protein:</strong> ~3g</p>
+        <p><strong>Allergens:</strong> None</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-category">
+    <h3>Pepper Soup</h3>
+
+    <div class="menu-grid">
+      <div class="menu-item" data-category="pepper-soup">
+          <span class="badge badge-popular">🔥 Popular</span>
+          <button class="favorite-btn" data-name="Goat Meat Pepper Soup" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/Goat Meat Pepper Soup.jpg" alt="Goat Meat Pepper Soup">
+          <h4>Goat Meat Pepper Soup</h4>
+          <p>Spicy goat meat pepper soup.</p>
+          <span class="price">₦4,500</span>
+          <button class="add-to-cart" data-name="Goat Meat Pepper Soup" data-price="4500">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-goat-meat-pepper-soup" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-goat-meat-pepper-soup">
+        <p><strong>Calories:</strong> ~380 kcal</p>
+        <p><strong>Protein:</strong> ~28g</p>
+        <p><strong>Allergens:</strong> None</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="pepper-soup">
+          <button class="favorite-btn" data-name="Chicken Pepper Soup" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/Chicken Pepper Soup.jpg" alt="Chicken Pepper Soup">
+          <h4>Chicken Pepper Soup</h4>
+          <p>Spicy chicken pepper soup.</p>
+          <span class="price">₦4,500</span>
+          <button class="add-to-cart" data-name="Chicken Pepper Soup" data-price="4500">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-chicken-pepper-soup" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-chicken-pepper-soup">
+        <p><strong>Calories:</strong> ~350 kcal</p>
+        <p><strong>Protein:</strong> ~26g</p>
+        <p><strong>Allergens:</strong> None</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="pepper-soup">
+          <button class="favorite-btn" data-name="Yummy Chicken Pepper Soup" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/Yummy Chicken Pepper Soup.jfif" alt="Yummy Chicken Pepper Soup">
+          <h4>Yummy Chicken Pepper Soup</h4>
+          <p>Spicy yummy chicken pepper soup.</p>
+          <span class="price">₦4,500</span>
+          <button class="add-to-cart" data-name="Yummy Chicken Pepper Soup" data-price="4500">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-yummy-chicken-pepper-soup" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-yummy-chicken-pepper-soup">
+        <p><strong>Calories:</strong> ~360 kcal</p>
+        <p><strong>Protein:</strong> ~27g</p>
+        <p><strong>Allergens:</strong> None</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="pepper-soup">
+          <button class="favorite-btn" data-name="Cat Fish Pepper Soup" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/Cat Fish Pepper Soup.jfif" alt="Cat Fish Pepper Soup">
+          <h4>Cat Fish Pepper Soup</h4>
+          <p>Spicy cat fish pepper soup.</p>
+          <span class="price">₦4,500</span>
+          <button class="add-to-cart" data-name="Cat Fish Pepper Soup" data-price="4500">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-cat-fish-pepper-soup" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-cat-fish-pepper-soup">
+        <p><strong>Calories:</strong> ~400 kcal</p>
+        <p><strong>Protein:</strong> ~30g</p>
+        <p><strong>Allergens:</strong> Fish</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="pepper-soup">
+          <button class="favorite-btn" data-name="Cat Fish Pepper Soup" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/cat fish pepper soup.webp" alt="cat fish pepper soup">
+          <h4>Cat Fish Pepper Soup</h4>
+          <p>Spicy cat fish pepper soup.</p>
+          <span class="price">₦4,500</span>
+          <button class="add-to-cart" data-name="Cat Fish Pepper Soup" data-price="4500">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-cat-fish-pepper-soup" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-cat-fish-pepper-soup">
+        <p><strong>Calories:</strong> ~400 kcal</p>
+        <p><strong>Protein:</strong> ~30g</p>
+        <p><strong>Allergens:</strong> Fish</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      
+    </div>
+  </div>
+
+  <div class="menu-category">
+    <h3>Nigerian Drinks</h3>
+
+    <div class="menu-grid">
+      <div class="menu-item" data-category="drinks">
+          <span class="badge badge-popular">🔥 Popular</span>
+          <button class="favorite-btn" data-name="Zobo" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/Zobo.jpg" alt="Zobo">
+          <h4>Zobo</h4>
+          <p>Refreshing hibiscus drink.</p>
+          <span class="price">₦1,000</span>
+          <button class="add-to-cart" data-name="Zobo" data-price="1000">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-zobo" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-zobo">
+        <p><strong>Calories:</strong> ~90 kcal</p>
+        <p><strong>Protein:</strong> ~0g</p>
+        <p><strong>Allergens:</strong> None</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="drinks">
+          <button class="favorite-btn" data-name="Fura da nono" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/Fura da nono.jpg" alt="Fura da nono">
+          <h4>Fura da nono</h4>
+          <p>Refreshing milk and fura drink.</p>
+          <span class="price">₦1,500</span>
+          <button class="add-to-cart" data-name="Fura da nono" data-price="1500">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-fura-da-nono" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-fura-da-nono">
+        <p><strong>Calories:</strong> ~180 kcal</p>
+        <p><strong>Protein:</strong> ~6g</p>
+        <p><strong>Allergens:</strong> Dairy</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="drinks">
+          <button class="favorite-btn" data-name="Kunu Zaki" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/Kunu Zaki.png" alt="Kunu Zaki">
+          <h4>Kunu Zaki</h4>
+          <p>Refreshing millet drink.</p>
+          <span class="price">₦1,000</span>
+          <button class="add-to-cart" data-name="Kunu Zaki" data-price="1000">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-kunu-zaki" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-kunu-zaki">
+        <p><strong>Calories:</strong> ~120 kcal</p>
+        <p><strong>Protein:</strong> ~2g</p>
+        <p><strong>Allergens:</strong> None</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="drinks">
+          <button class="favorite-btn" data-name="Kunu Aya" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/Kunu Aya.jpg" alt="Kunu Aya">
+          <h4>Kunu Aya</h4>
+          <p>Refreshing tiger nut drink.</p>
+          <span class="price">₦1,000</span>
+          <button class="add-to-cart" data-name="Kunu Aya" data-price="1000">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-kunu-aya" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-kunu-aya">
+        <p><strong>Calories:</strong> ~140 kcal</p>
+        <p><strong>Protein:</strong> ~3g</p>
+        <p><strong>Allergens:</strong> Nuts (tiger nut)</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+
+      <div class="menu-item" data-category="drinks">
+          <button class="favorite-btn" data-name="Kunu Gyada" aria-label="Save to favourites">♡</button>
+          
+          <img loading="lazy" src="images/Kunu Gyada.jpg" alt="Kunu Gyada">
+          <h4>Kunu Gyada</h4>
+          <p>Refreshing groundnut drink.</p>
+          <span class="price">₦1,000</span>
+          <button class="add-to-cart" data-name="Kunu Gyada" data-price="1000">Add to Cart</button>
+      <button class="nutrition-toggle" data-target="nutrition-kunu-gyada" type="button">ℹ️ Nutrition Info</button>
+      <div class="nutrition-panel" id="nutrition-kunu-gyada">
+        <p><strong>Calories:</strong> ~160 kcal</p>
+        <p><strong>Protein:</strong> ~5g</p>
+        <p><strong>Allergens:</strong> Groundnut (peanut)</p>
+        <p><strong>Certification:</strong> ✅ Halal Certified</p>
+        <p class="nutrition-disclaimer">Values are estimates for guidance only.</p>
+      </div>
+    
+      </div>
+  </div>
+  </div>
+</div>
+
+<section id="about" class="about-section">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>About Halal Kitchen</h2>
+      <p>
+       Halal Kitchen is a modern digital restaurant platform created to demonstrate how technology can empower local food businesses in Nigeria. Although fictional, it reflects the challenges many small restaurants face, including limited online visibility, manual order processing, and difficulty reaching customers. By combining a user-friendly website with digital ordering and future management features, Halal Kitchen demonstrates how affordable technology can support business growth, improve customer convenience, and contribute to community development.
+      </p>
+      <p>
+        Our goal is to provide a warm environment where families and friends can
+        enjoy authentic Nigerian flavors at affordable prices.
+      </p>
+      <p class="about-closing">
+        Halal Kitchen is more than a restaurant website. It is a digital
+        empowerment platform designed to help small restaurants embrace
+        technology, improve customer engagement, support local communities,
+        and demonstrate how accessible digital tools can contribute to
+        sustainable economic growth.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="community" class="community">
+    <h2>Supporting Our Community</h2>
+    <p>
+        Halal Kitchen is more than a restaurant.
+        Our platform helps local food businesses embrace digital
+        technology while making quality meals easier to access.
+    </p>
+    <div class="community-grid">
+        <div class="community-card">
+            <h3>🍛 Community Meal</h3>
+            <p>
+                Surplus meals get sold at a discount before closing
+                instead of going to waste.
+            </p>
+            <p class="community-problem">Tackles: food waste · affordable meals</p>
+            <div class="community-action">
+              <span class="community-price">₦1,500</span>
+              <button class="add-to-cart" data-name="Community Meal Deal" data-price="1500">
+                  Add Deal to Cart
+              </button>
+            </div>
+            <p class="community-note">Available daily after 8:00 PM, while supplies last.</p>
+        </div>
+
+        <div class="community-card">
+            <h3>❤️ Feed Someone</h3>
+            <p>
+                Add a meal donation to your order — we deliver it to
+                someone in need in our community.
+            </p>
+            <p class="community-problem">Tackles: hunger · community support</p>
+            <div class="community-action">
+              <span class="community-price">₦2,000</span>
+              <button class="add-to-cart" data-name="Donate a Meal" data-price="2000">
+                  Donate a Meal
+              </button>
+            </div>
+        </div>
+
+        <div class="community-card">
+            <h3>🌾 Local Vendors</h3>
+            <p>
+                Our rice, vegetables, and spices are sourced from
+                local Kano farmers and market traders.
+            </p>
+            <p class="community-problem">Tackles: local business support · economic empowerment</p>
+            <ul class="vendor-list">
+              <li>Rice — Tsamiya-Boka Cooperative Farmers</li>
+              <li>Vegetables &amp; Pepper — Sabon Gari Market</li>
+              <li>Spices — Kano Central Market Traders</li>
+            </ul>
+        </div>
+
+        <div class="community-card">
+            <h3>🎓 Student Discount</h3>
+            <p>
+                Students get 10% off their order — just apply the
+                code at checkout.
+            </p>
+            <p class="community-problem">Tackles: affordable feeding for students</p>
+            <div class="student-code">STUDENT10</div>
+        </div>
+
+        <div class="community-card">
+            <h3>🥗 Nutrition Information</h3>
+            <p>
+                Every meal on our menu lists estimated calories,
+                protein, allergens, and halal certification —
+                look for the "Nutrition Info" toggle on any dish.
+            </p>
+            <p class="community-problem">Tackles: healthy eating awareness</p>
+        </div>
+
+        <div class="community-card">
+            <h3>📱 Digital Inclusion</h3>
+            <p>
+                Helping small restaurants become part of Nigeria's
+                digital economy.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+<section id="impact" class="digital-impact">
+  <h2>Digital Transformation Impact</h2>
+  <p>
+    Our platform empowers local restaurants through digital technology,
+    making online food ordering accessible while promoting community
+    development and economic growth.
+  </p>
+  <div class="impact-grid">
+    <div class="impact-card">
+      <h3>85%</h3>
+      <p>Reduced Manual Ordering</p>
+    </div>
+    <div class="impact-card">
+      <h3>40%</h3>
+      <p>Increase in Customer Reach</p>
+    </div>
+    <div class="impact-card">
+      <h3>24/7</h3>
+      <p>Online Availability</p>
+    </div>
+    <div class="impact-card">
+      <h3>100%</h3>
+      <p>Mobile Friendly</p>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <h2>Community Voices</h2>
+  <p class="section-note">Sample testimonials illustrating the experience this platform aims to deliver.</p>
+  <div class="testimonial-grid">
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"This platform makes ordering local meals very easy."</p>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"The Community Meals initiative is an excellent idea."</p>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"I hope more restaurants adopt this platform."</p>
+    </div>
+  </div>
+</section>
+
+<section class="platform-features">
+  <h2>Platform Features</h2>
+  <div class="feature-grid">
+    <span>✔ Digital Menu</span>
+    <span>✔ Shopping Cart</span>
+    <span>✔ WhatsApp Ordering</span>
+    <span>✔ Business Dashboard</span>
+    <span>✔ Community Meals</span>
+    <span>✔ Student Discount</span>
+    <span>✔ Vendor Support</span>
+    <span>✔ Analytics</span>
+    <span>✔ Progressive Web App</span>
+    <span>✔ Offline Access</span>
+    <span>✔ Mobile Friendly</span>
+    <span>✔ Google Maps</span>
+  </div>
+</section>
+
+<section class="business-value">
+  <h2>Business Value</h2>
+  <div class="impact-grid">
+    <div class="impact-card"><span class="value-icon">📈</span><p>Increase Sales</p></div>
+    <div class="impact-card"><span class="value-icon">💰</span><p>Reduce Costs</p></div>
+    <div class="impact-card"><span class="value-icon">📊</span><p>Monitor Performance</p></div>
+    <div class="impact-card"><span class="value-icon">🤝</span><p>Strengthen Communities</p></div>
+  </div>
+</section>
+
+<section class="sdg-section">
+  <h2>Aligned with the UN Sustainable Development Goals</h2>
+  <div class="sdg-grid">
+    <div class="sdg-card sdg-2">
+      <h3>SDG 2</h3>
+      <p>Zero Hunger</p>
+    </div>
+    <div class="sdg-card sdg-8">
+      <h3>SDG 8</h3>
+      <p>Decent Work</p>
+    </div>
+    <div class="sdg-card sdg-9">
+      <h3>SDG 9</h3>
+      <p>Innovation</p>
+    </div>
+    <div class="sdg-card sdg-11">
+      <h3>SDG 11</h3>
+      <p>Sustainable Cities</p>
+    </div>
+  </div>
+</section>
+
+<section class="story">
+  <h2>Imagine This Scenario</h2>
+  <p>
+    A small restaurant in Kano joins the platform.
+    Within weeks:
+  </p>
+  <ul class="story-list">
+    <li>✔ Receives online orders</li>
+    <li>✔ Tracks sales digitally</li>
+    <li>✔ Connects with nearby customers</li>
+    <li>✔ Supports local food suppliers</li>
+    <li>✔ Donates excess meals to vulnerable people</li>
+    <li>✔ Grows income through digital technology</li>
+  </ul>
+</section>
+
+<section class="owners">
+  <h2>How We Empower Small Restaurants</h2>
+  <div class="owner-grid">
+    <div>📱 Digital Presence</div>
+    <div>💳 Easy Ordering</div>
+    <div>📊 Sales Analytics</div>
+    <div>📦 Inventory Insights</div>
+    <div>📢 Customer Engagement</div>
+    <div>🌍 Community Visibility</div>
+  </div>
+</section>
+
+<section class="future-section">
+  <h2>Future AI Features</h2>
+  <div class="future-grid">
+    <div class="future-card">
+      <span class="future-icon">🤖</span>
+      <h3>AI Meal Recommendation</h3>
+      <p>Suggest meals based on customer preferences.</p>
+    </div>
+    <div class="future-card">
+      <span class="future-icon">📈</span>
+      <h3>Demand Prediction</h3>
+      <p>Predict daily demand to reduce food waste.</p>
+    </div>
+    <div class="future-card">
+      <span class="future-icon">🛒</span>
+      <h3>Smart Inventory</h3>
+      <p>Notify restaurant owners before ingredients run out.</p>
+    </div>
+    <div class="future-card">
+      <span class="future-icon">🚚</span>
+      <h3>Delivery Optimization</h3>
+      <p>Recommend the fastest delivery routes.</p>
+    </div>
+  </div>
+</section>
+
+<section class="expansion">
+  <h2>Future Expansion</h2>
+  <div class="future-grid future-grid-simple">
+    <div>Restaurant Network</div>
+    <div>Vendor Portal</div>
+    <div>Mobile Application</div>
+    <div>Online Payment</div>
+    <div>AI Forecasting</div>
+    <div>National Rollout</div>
+  </div>
+</section>
+
+<section class="technology">
+  <h2>Technology Stack</h2>
+  <div class="tech-grid">
+    <div>HTML5</div>
+    <div>CSS3</div>
+    <div>JavaScript ES6</div>
+    <div>Local Storage</div>
+    <div>PWA</div>
+    <div>Service Worker</div>
+    <div>Responsive Design</div>
+    <div>Google Maps API</div>
+    <div>WhatsApp Integration</div>
+  </div>
+</section>
+
+<section class="skills">
+  <h2>Digital Skills Demonstrated</h2>
+  <ul>
+    <li>Responsive Web Design</li>
+    <li>Progressive Web Apps</li>
+    <li>JavaScript Programming</li>
+    <li>Local Storage</li>
+    <li>User Experience Design</li>
+    <li>Business Analytics</li>
+    <li>Community-focused Product Design</li>
+  </ul>
+</section>
+
+<section class="innovation">
+  <h2>Innovation Highlights</h2>
+  <div class="innovation-grid">
+    <div>✔ Progressive Web App</div>
+    <div>✔ Offline Access</div>
+    <div>✔ Mobile First Design</div>
+    <div>✔ Business Analytics</div>
+    <div>✔ Community Dashboard</div>
+    <div>✔ WhatsApp Commerce</div>
+    <div>✔ Responsive UI</div>
+    <div>✔ Local Vendor Support</div>
+  </div>
+</section>
+
+<section class="roadmap">
+  <h2>Platform Roadmap</h2>
+  <ul>
+    <li>✔ Digital Menu</li>
+    <li>✔ Shopping Cart</li>
+    <li>✔ Admin Dashboard</li>
+    <li>✔ Business Analytics</li>
+    <li>✔ Community Support</li>
+    <li>⬜ AI Recommendation Engine</li>
+    <li>⬜ Online Payment Gateway</li>
+    <li>⬜ Vendor Portal</li>
+    <li>⬜ Driver Application</li>
+    <li>⬜ Mobile App</li>
+  </ul>
+</section>
+
+<section class="mission">
+  <h2>Why This Project Matters</h2>
+  <p>
+    Across Nigeria, many small restaurants still rely entirely on walk-in
+    customers and manual ordering. This platform demonstrates how affordable
+    web technologies can help local businesses embrace digital transformation
+    without requiring expensive software.
+  </p>
+  <p>
+    Beyond improving business operations, the platform encourages community
+    support through meal donations, student discounts and partnerships with
+    local vendors.
+  </p>
+</section>
+
+<section class="community-problem">
+  <h2>The Problem We Solve</h2>
+  <p>Many small restaurants struggle with:</p>
+  <ul class="problem-list">
+    <li>Limited online visibility</li>
+    <li>Manual order management</li>
+    <li>Difficulty reaching new customers</li>
+    <li>Lack of affordable digital tools</li>
+    <li>Limited business insights</li>
+  </ul>
+  <p>
+    Our platform addresses these challenges by providing a simple, affordable
+    and mobile-friendly digital solution while encouraging community
+    engagement through meal donations and partnerships with local vendors.
+  </p>
+</section>
+
+<section class="project-summary">
+  <h2>3MTT Knowledge Showcase</h2>
+  <p>
+    Halal Kitchen demonstrates how digital skills can be applied to solve
+    real community problems through technology, innovation and
+    entrepreneurship.
+  </p>
+</section>
+
+<section id="feedback" class="feedback-section">
+  <h2>⭐ Customer Feedback</h2>
+
+  <div class="feedback-summary">
+    <span id="average-rating">4.8</span>
+    <div id="average-stars" class="stars-display">★★★★★</div>
+    <span id="review-count">(128 reviews)</span>
+  </div>
+
+  <div class="feedback-grid" id="feedback-grid">
+    <!-- Reviews render here via script.js -->
+  </div>
+
+  <div class="feedback-form-wrap">
+    <h3>Share Your Experience</h3>
+    <div class="star-picker" id="star-picker">
+      <span class="star" data-value="1">☆</span>
+      <span class="star" data-value="2">☆</span>
+      <span class="star" data-value="3">☆</span>
+      <span class="star" data-value="4">☆</span>
+      <span class="star" data-value="5">☆</span>
+    </div>
+    <input type="text" id="review-name" placeholder="Your name (optional)">
+    <textarea id="review-comment" rows="3" placeholder="Tell us about your experience..."></textarea>
+    <button id="submit-review-btn" type="button" class="btn">Submit Review</button>
+  </div>
+</section>
+
+<section id="faq" class="faq-section">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question" type="button">
+        Do you deliver outside Kano?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Right now we only deliver within the Kano metro area. Customers outside Kano are welcome to place pickup orders in advance.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" type="button">
+        How long does delivery take?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Most orders are ready within 15–45 minutes depending on order size, plus delivery time based on your location.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" type="button">
+        Is all your food halal certified?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Yes — every meal on our menu is halal certified.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" type="button">
+        How do I use the student discount?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Enter the code <strong>STUDENT10</strong> in the promo code field at checkout to get 10% off your order.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" type="button">
+        Can I pay online?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Orders are currently confirmed and paid for via WhatsApp once your order is sent — our team will share payment details there.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" type="button">
+        What are your opening hours?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>We're open daily from 8:00 AM to 10:00 PM. Check the live status bar at the top of the page to see if we're open right now.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <h2>Contact Us</h2>
+
+  <div class="contact-container">
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <p><strong>📍 Address:</strong> Rakad Tsamiya-Boka, Hotoro, Kano</p>
+      <p><strong>📞 Phone:</strong> 08038079393</p>
+      <p><strong>✉️ Email:</strong> muritador2@gmail.com</p>
+      <p><strong>⏰ Opening Hours:</strong> 8:00 AM – 10:00 PM (Daily)</p>
+    </div>
+
+
+    <!-- Contact Form -->
+    <form id="contactForm" class="contact-form">
+      <input id="name" type="text" placeholder="Your Name" required>
+      <input id="email" type="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="formMessage"></p>
+    </form>
+  </div>
+</section>
+
+  </main>
+
+
+<section class="map">
+  <h2>Find Us</h2>
+  <div class="map-container">
+    <!-- Paste Google Map iframe below -->
+    <iframe
+      title="Halal Kitchen location on Google Maps"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3903.006885484207!2d8.5802605745899!3d11.974024835964542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x11ae822553bf8521%3A0xb6d0029cdcd14469!2sTsamiyar%20Boka%20Bus%20Station!5e0!3m2!1sen!2sng!4v1766910061694!5m2!1sen!2sng"
+      width="100%"
+      height="350"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+<div id="cart-sidebar" class="cart-sidebar">
+  <div class="cart-header">
+    <h2>🛒 Your Order</h2>
+    <button id="close-cart" type="button" aria-label="Close cart">&times;</button>
+  </div>
+  
+  <!-- Cart items will be rendered here -->
+  <div id="cart-items">
+    <p>Your cart is empty.</p>
+  </div>
+  
+  <!-- Total amount -->
+  <div class="cart-summary">
+    <h3>Total: ₦<span id="cart-total">0</span></h3>
+  </div>
+  
+  <!-- Clear cart button -->
+  <button id="clear-cart">🗑 Clear Cart</button>
+  
+  <!-- Checkout button -->
+  <div class="cart-footer">
+    <button id="checkout-btn">
+      Checkout
+    </button>
+  </div>
+</div>
+
+<!-- Checkout Modal -->
+<div id="checkout-modal" class="checkout-modal">
+  <div class="checkout-modal-content">
+    <div class="checkout-modal-header">
+      <h2>Complete Your Order</h2>
+      <button id="close-checkout" type="button" aria-label="Close checkout">&times;</button>
+    </div>
+
+    <form id="checkout-form">
+      <label for="customer-name">Full Name *</label>
+      <input type="text" id="customer-name" placeholder="Enter your full name" required>
+
+      <label for="customer-phone">Phone Number (optional)</label>
+      <input type="tel" id="customer-phone" placeholder="e.g. 0803 807 9393">
+
+      <label>Order Type *</label>
+      <div class="order-type-options">
+        <label class="radio-option">
+          <input type="radio" name="order-type" value="Delivery" checked>
+          🚚 Delivery
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="order-type" value="Pickup">
+          🏠 Pickup
+        </label>
+      </div>
+
+      <div id="delivery-address-wrap">
+        <label for="delivery-address">Delivery Address</label>
+        <textarea id="delivery-address" rows="2" placeholder="Enter your delivery address"></textarea>
+      </div>
+
+      <label for="promo-code">Promo / Student Code (optional)</label>
+      <input type="text" id="promo-code" placeholder="e.g. STUDENT10">
+      <p id="promo-message" class="promo-message"></p>
+
+      <div class="checkout-summary">
+        <h3>Order Summary</h3>
+        <div id="checkout-summary-items"></div>
+        <div class="checkout-summary-row">
+          <span>Subtotal</span>
+          <span>₦<span id="checkout-subtotal">0</span></span>
+        </div>
+        <div class="checkout-summary-row" id="checkout-discount-row" style="display:none;">
+          <span>Student Discount (10%)</span>
+          <span>−₦<span id="checkout-discount">0</span></span>
+        </div>
+        <div class="checkout-summary-total">
+          <span>Total</span>
+          <span>₦<span id="checkout-total">0</span></span>
+        </div>
+        <p class="prep-time">⏱ Estimated preparation time: <span id="prep-time">15 minutes</span></p>
+      </div>
+
+      <button type="submit" id="send-order-btn" class="btn">Send Order via WhatsApp</button>
+    </form>
+  </div>
+</div>
+
+<!-- Overlay -->
+<div id="overlay" class="overlay"></div>
+
+<!-- ================================================================
+     CALL-TO-ACTION SECTION
+     ================================================================ -->
+<section class="cta-section">
+  <div class="cta-container">
+    <h2>Ready to Digitize Your Restaurant?</h2>
+    <p>
+      Join the movement towards smarter, digital food businesses.
+      Become part of a growing community of local restaurants embracing
+      technology.
+    </p>
+    <div class="cta-buttons">
+      <a href="admin.html" class="btn btn-primary">Get Started</a>
+      <a href="#menu" class="btn btn-secondary">Explore Menu</a>
+    </div>
+    <p class="cta-note">🚀 Empowering small restaurants across Nigeria</p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="footer-content">
+    <h3>Halal Kitchen</h3>
+    <p class="footer-tagline">A Digital Empowerment Platform for Small Restaurants and Communities</p>
+    <p>Rakad Tsamiya-Boka, Hotoro, Kano</p>
+    <p class="footer-serving">Developed for the 3MTT Knowledge Showcase</p>
+
+    <ul class="footer-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="admin.html">Dashboard</a></li>
+    </ul>
+
+    <div class="footer-builtwith">
+      <p>Built With</p>
+      <div class="footer-tech-tags">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>Progressive Web App</span>
+        <span>Google Maps</span>
+        <span>Local Storage</span>
+        <span>WhatsApp API</span>
+      </div>
+    </div>
+
+    <p class="footer-version">Version 1.0</p>
+    <p class="footer-showcase">Built for the 3MTT Knowledge Showcase 2026</p>
+
+    <p class="copyright">
+      © 2026 Halal Kitchen. All Rights Reserved. ·
+      <a href="admin.html" class="admin-footer-link">Admin (demo)</a>
+    </p>
+  </div>
+</footer>
+
+<!-- WhatsApp Order Button -->
+<a
+  href="https://wa.me/2348038079393?text=Hello%20Halal%20Kitchen,%20I%20would%20like%20to%20place%20an%20order."
+  class="whatsapp-btn"
+  target="_blank"
+>
+  <img loading="lazy" src="images/whatsapp.png" alt="Order on WhatsApp">
+</a>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

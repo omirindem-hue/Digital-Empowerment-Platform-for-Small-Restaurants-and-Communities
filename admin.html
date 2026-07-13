@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Empowerment Dashboard | Halal Kitchen</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/jpeg" href="images/Logo.jpg">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+  <!-- Login Gate -->
+  <div id="login-screen" class="login-screen">
+    <div class="login-box">
+      <img src="images/Logo.jpg" alt="Halal Kitchen" class="login-logo">
+      <h1>Restaurant Digital Empowerment Dashboard</h1>
+      <p class="login-subtitle">Helping small restaurants grow through digital technology and community insights.</p>
+
+      <label for="admin-passcode">Passcode</label>
+      <input type="password" id="admin-passcode" placeholder="Enter passcode">
+      <button id="login-btn" type="button" class="btn">Log In</button>
+      <p id="login-error" class="login-error"></p>
+
+      <p class="login-hint">Demo passcode: <code>admin123</code></p>
+    </div>
+  </div>
+
+  <!-- Dashboard -->
+  <div id="dashboard" class="dashboard hidden">
+
+    <header class="admin-header">
+      <div class="admin-header-title">
+        <img src="images/Logo.jpg" alt="Halal Kitchen">
+        <div>
+          <h1>Welcome back 👋</h1>
+          <p class="admin-subtitle">Monitor your restaurant, support your community, and make smarter business decisions from one dashboard.</p>
+        </div>
+      </div>
+      <div class="admin-header-actions">
+        <a href="index.html" class="admin-link">← Back to Site</a>
+        <button id="logout-btn" type="button" class="admin-link-btn">Log Out</button>
+      </div>
+    </header>
+
+    <div class="demo-banner">
+      ⚠️ This is a front-end simulation for demonstration purposes. Changes are stored
+      only in <strong>your browser</strong> (localStorage) and do not affect the live
+      menu customers see on the site.
+    </div>
+
+    <main class="admin-main">
+
+      <!-- Impact Highlight / Community Success Story -->
+      <section class="impact-highlight">
+        <div class="highlight-card">
+          <span class="highlight-icon">🌟</span>
+          <div>
+            <h3>Impact Highlight</h3>
+            <p>A local restaurant increased its visibility after adopting the platform, reaching more customers through digital ordering and menu management.</p>
+            <span class="highlight-note">Illustrative example</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Row 1: Menu Stats -->
+      <section class="admin-stats">
+        <div class="admin-stat-card stat-green">
+          <span id="stat-total">0</span>
+          <p>Total Meals</p>
+        </div>
+        <div class="admin-stat-card stat-blue">
+          <span id="stat-available">0</span>
+          <p>Available</p>
+        </div>
+        <div class="admin-stat-card stat-orange">
+          <span id="stat-unavailable">0</span>
+          <p>Unavailable</p>
+        </div>
+        <div class="admin-stat-card stat-purple">
+          <span id="stat-vendors">18</span>
+          <p>Registered Restaurants</p>
+        </div>
+      </section>
+
+      <!-- Stats Row 2: Business Analytics -->
+      <section class="admin-panel">
+        <div class="admin-panel-header">
+          <h2>📊 Business Analytics</h2>
+          <span class="demo-data-tag">Illustrative demo data</span>
+        </div>
+        <div class="analytics-grid">
+          <div class="analytics-card stat-green">
+            <h3 id="analytics-orders">28</h3>
+            <p>Today's Orders</p>
+          </div>
+          <div class="analytics-card stat-blue">
+            <h3 id="analytics-revenue">₦86,500</h3>
+            <p>Today's Revenue</p>
+          </div>
+          <div class="analytics-card stat-orange">
+            <h3 id="analytics-popular">Jollof Rice</h3>
+            <p>Popular Meal</p>
+          </div>
+          <div class="analytics-card stat-purple">
+            <h3 id="analytics-satisfaction">96%</h3>
+            <p>Customer Satisfaction</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Row 3: Community Impact -->
+      <section class="admin-panel">
+        <div class="admin-panel-header">
+          <h2>🌍 Community Impact</h2>
+          <span class="demo-data-tag">Illustrative demo data</span>
+        </div>
+        <div class="analytics-grid">
+          <div class="analytics-card stat-green">
+            <h3 id="community-digitized">18</h3>
+            <p>Restaurants Digitized</p>
+          </div>
+          <div class="analytics-card stat-blue">
+            <h3 id="community-jobs">56</h3>
+            <p>Local Jobs Supported</p>
+          </div>
+          <div class="analytics-card stat-orange">
+            <h3 id="community-meals">2,450</h3>
+            <p>Meals Ordered</p>
+          </div>
+          <div class="analytics-card stat-purple">
+            <h3 id="community-co2">85 kg</h3>
+            <p>CO₂ Saved</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Row 4: Platform Overview -->
+      <section class="admin-panel">
+        <div class="admin-panel-header">
+          <h2>📈 Platform Overview</h2>
+          <span class="demo-data-tag">Illustrative demo data</span>
+        </div>
+        <div class="analytics-grid">
+          <div class="analytics-card stat-green"><h3>85%</h3><p>Digital Adoption</p></div>
+          <div class="analytics-card stat-blue"><h3>92%</h3><p>Customer Engagement</p></div>
+          <div class="analytics-card stat-orange"><h3>40%</h3><p>Restaurant Growth</p></div>
+          <div class="analytics-card stat-purple"><h3>68%</h3><p>Community Reach</p></div>
+        </div>
+      </section>
+
+      <!-- Two-column layout: AI Insights + Activity Feed -->
+      <div class="admin-two-col">
+        <!-- AI Business Insights -->
+        <section class="admin-panel admin-panel-half">
+          <div class="admin-panel-header">
+            <h2>🤖 AI Business Insights</h2>
+            <span class="demo-data-tag">Simulated insights</span>
+          </div>
+          <ul class="recommendation-list">
+            <li>📈 Your best-selling meal this week is <strong>Jollof Rice</strong>.</li>
+            <li>📊 Friday evenings generate the highest demand.</li>
+            <li>🥤 Consider increasing stock of drinks by 20%.</li>
+            <li>🌾 Community Meal Deal is gaining traction — promote it more.</li>
+            <li>📱 Customer engagement is up 15% this month.</li>
+          </ul>
+          <p class="ai-disclaimer">These are simulated AI-generated insights, illustrating how future versions of the platform could support data-driven business decisions.</p>
+        </section>
+
+        <!-- Live Activity Feed -->
+        <section class="admin-panel admin-panel-half">
+          <div class="admin-panel-header">
+            <h2>🕐 Recent Activities</h2>
+            <span class="demo-data-tag">Live feed</span>
+          </div>
+          <div class="activity-feed">
+            <div class="activity-item">
+              <span class="activity-time">09:05</span>
+              <span class="activity-text">Order #120 placed</span>
+            </div>
+            <div class="activity-item">
+              <span class="activity-time">09:18</span>
+              <span class="activity-text">Menu updated</span>
+            </div>
+            <div class="activity-item">
+              <span class="activity-time">09:22</span>
+              <span class="activity-text">Restaurant registered</span>
+            </div>
+            <div class="activity-item">
+              <span class="activity-time">09:45</span>
+              <span class="activity-text">Community report generated</span>
+            </div>
+            <div class="activity-item">
+              <span class="activity-time">10:02</span>
+              <span class="activity-text">5 meals donated to community</span>
+            </div>
+            <div class="activity-item">
+              <span class="activity-time">10:15</span>
+              <span class="activity-text">Student discount used #12</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Community Notice Board -->
+      <section class="admin-panel">
+        <div class="admin-panel-header">
+          <h2>📢 Community Notice Board</h2>
+          <span class="demo-data-tag">Live updates</span>
+        </div>
+        <div class="notice-board">
+          <div class="notice-item">
+            <span class="notice-badge">New</span>
+            <span>Local restaurant joined the platform</span>
+          </div>
+          <div class="notice-item">
+            <span class="notice-badge">Update</span>
+            <span>Two new meals added to the menu</span>
+          </div>
+          <div class="notice-item">
+            <span class="notice-badge">Promo</span>
+            <span>Weekend discount starts Friday</span>
+          </div>
+          <div class="notice-item">
+            <span class="notice-badge">Info</span>
+            <span>Vendor registration now open</span>
+          </div>
+          <div class="notice-item">
+            <span class="notice-badge">Community</span>
+            <span>Meal donation program reaches 150+ beneficiaries</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Community Development Panel -->
+      <section class="admin-panel">
+        <div class="admin-panel-header">
+          <h2>🌱 Community Benefits</h2>
+          <span class="demo-data-tag">SDG Alignment</span>
+        </div>
+        <div class="community-benefits-grid">
+          <div class="benefit-item">✅ Digital Inclusion</div>
+          <div class="benefit-item">✅ Small Business Growth</div>
+          <div class="benefit-item">✅ Employment Support</div>
+          <div class="benefit-item">✅ Local Food Accessibility</div>
+          <div class="benefit-item">✅ Reduced Paper Waste</div>
+          <div class="benefit-item">✅ Increased Business Visibility</div>
+        </div>
+      </section>
+
+      <!-- SDGs Section -->
+      <section class="admin-panel">
+        <div class="admin-panel-header">
+          <h2>🎯 Supports Sustainable Development Goals</h2>
+          <span class="demo-data-tag">SDG Alignment</span>
+        </div>
+        <div class="sdg-grid">
+          <div class="sdg-card sdg-2">
+            <h3>SDG 2</h3>
+            <p>Zero Hunger</p>
+          </div>
+          <div class="sdg-card sdg-8">
+            <h3>SDG 8</h3>
+            <p>Decent Work & Economic Growth</p>
+          </div>
+          <div class="sdg-card sdg-9">
+            <h3>SDG 9</h3>
+            <p>Industry, Innovation & Infrastructure</p>
+          </div>
+          <div class="sdg-card sdg-11">
+            <h3>SDG 11</h3>
+            <p>Sustainable Cities & Communities</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Export Report Button -->
+      <section class="admin-panel export-section">
+        <div class="export-actions">
+          <button id="export-report-btn" type="button" class="btn btn-export">📄 Download Community Report</button>
+          <p class="export-note">Generates a summary of platform impact and community metrics.</p>
+        </div>
+      </section>
+
+      <!-- Add New Meal -->
+      <section class="admin-panel">
+        <h2>➕ Add New Meal</h2>
+        <form id="add-meal-form" class="add-meal-form">
+          <input type="text" id="new-meal-name" placeholder="Meal name" required>
+
+          <select id="new-meal-category" required>
+            <option value="" disabled selected>Category</option>
+            <option value="rice">Rice</option>
+            <option value="swallow">Swallow</option>
+            <option value="pepper-soup">Pepper Soup</option>
+            <option value="drinks">Drinks</option>
+          </select>
+
+          <input type="number" id="new-meal-price" placeholder="Price (₦)" min="0" required>
+
+          <label class="checkbox-label">
+            <input type="checkbox" id="new-meal-available" checked>
+            Available
+          </label>
+
+          <button type="submit" class="btn">Add Meal</button>
+        </form>
+      </section>
+
+      <!-- Current Menu -->
+      <section class="admin-panel">
+        <div class="admin-panel-header">
+          <h2>📋 Current Menu</h2>
+          <div class="admin-toolbar">
+            <select id="category-filter">
+              <option value="all">All Categories</option>
+              <option value="rice">Rice</option>
+              <option value="swallow">Swallow</option>
+              <option value="pepper-soup">Pepper Soup</option>
+              <option value="drinks">Drinks</option>
+            </select>
+            <button id="reset-data-btn" type="button" class="admin-secondary-btn">Reset to Default Menu</button>
+          </div>
+        </div>
+
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Price (₦)</th>
+                <th>Availability</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="meals-table-body">
+              <!-- Rows rendered by js/admin.js -->
+            </tbody>
+          </table>
+        </div>
+
+        <p id="no-meals-message" class="no-meals-message hidden">No meals in this category.</p>
+      </section>
+
+    </main>
+
+    <footer class="admin-footer">
+      <p>Developed as a 3MTT Knowledge Showcase Project</p>
+      <p>Digital Empowerment Platform for Small Restaurants and Communities</p>
+      <p>Version 1.0</p>
+    </footer>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
